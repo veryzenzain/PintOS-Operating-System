@@ -5,7 +5,7 @@ This repo showcases low-level systems work in C across a real privilege boundary
 
 ## What’s implemented
 
-### 1) Process + Syscall Layer
+### 1) Process and Syscall Layer
 
 **Argument passing**
 - Properly constructs the initial user stack so `main(int argc, char** argv)` receives the expected values.
